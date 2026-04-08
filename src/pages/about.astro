@@ -5,9 +5,9 @@ import type { WithContext, Thing } from 'schema-dts';
 
 // Data describing the "About" section content
 const aboutData = {
-  title: 'DataNova,',
+  title: 'MithrasBridge,',
   description:
-    'founded in 2018, is a leading provider of powerful analytics tools that transform your Excel workspace into a comprehensive analytics powerhouse, making data analysis accessible and actionable for businesses worldwide.',
+    'is a leading SaaS platform providing intelligent solutions for modern businesses, making data analysis accessible and actionable for organizations worldwide.',
   statistics: [
     {
       label: 'Industry sectors served',
@@ -31,26 +31,26 @@ const expertiseData = {
     {
       title: 'AI-powered insights:',
       description:
-        'Uncover deep insights and predict trends with advanced AI algorithms for proactive decision-making.',
+        'Discover insights and predict trends with advanced AI algorithms to inform strategic decision-making.'
     },
     {
       title: 'Real-time data visualization:',
       description:
-        'Transform data into interactive visuals, tracking key metrics in real-time for actionable insights.',
+        'Transform data into interactive visuals, monitoring key metrics in real-time for business intelligence.'
     },
     {
       title: 'Predictive analytics engine:',
       description:
-        'Leverage machine learning to forecast trends and identify opportunities, staying ahead of the curve.',
+        'Use machine learning to forecast trends and identify opportunities for competitive advantage.'
     },
   ],
 };
 
 // SEO metadata for the page
 const seo = {
-  title: 'About DataNova',
+  title: 'About MithrasBridge',
   description:
-    'Learn more about DataNova, the analytics platform that transforms your Excel data with advanced insights and predictive models.',
+    'Learn more about MithraBridge, the SaaS platform providing intelligent solutions for modern businesses.',
 };
 
 // Schema.org metadata for SEO
@@ -60,15 +60,15 @@ const schema: WithContext<Thing> = {
   inLanguage: 'en-US',
   '@id': Astro.url.href,
   url: Astro.url.href,
-  name: 'About DataNova',
+  name: 'About MithrasBridge',
   description:
-    'Get to know DataNova, the powerful analytics platform for Excel that enables businesses to make data-driven decisions quickly with no coding required.',
+    'Get to know MithraBridge, the SaaS platform providing intelligent solutions for modern businesses.',
   isPartOf: {
     '@type': 'WebSite',
     url: `${Astro.site}`,
-    name: 'DataNova',
+    name: 'MithrasBridge',
     description:
-      'DataNova Analytics Inc. provides advanced analytics for Excel to help businesses unlock actionable insights quickly with no coding required.',
+      'MithrasBridge Inc. is a leading SaaS platform providing intelligent solutions for modern businesses.',
   },
 };
 ---

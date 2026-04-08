@@ -1,5 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..1000&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&display=swap');
+/* ============================================================
+   FONTS
+   GROQ THEME: Space Grotesk + IBM Plex Mono
+   ORIGINAL:   DM Sans + Work Sans (kept below, commented out)
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..1000&display=swap'); */
+/* @import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&display=swap'); */
 @import 'tailwindcss';
 
 /* Preline UI */
@@ -31,6 +37,33 @@
   --color-slate-900: oklch(0.208 0.042 265.755);
   --color-slate-950: oklch(0.129 0.042 264.695);
 
+  /* ============================================================
+     GROQ BRAND PALETTE  ← active
+     To revert: comment these out + uncomment the ORIGINAL block below
+     ============================================================
+     Groq Orange #F43E01  → teal-700
+     Groq Dark   #C23101  → teal-800
+     Groq Cream  #FAFAF8  → teal-50
+     Groq Cream2 #F3F3EE  → teal-100
+     Groq Warm   #E8E8DE  → teal-200
+     Groq Dark   #2D2F33  → teal-950
+     ============================================================ */
+  --color-teal-50:  oklch(98.5% 0.004 78);
+  --color-teal-100: oklch(96.3% 0.009 78);
+  --color-teal-200: oklch(92.8% 0.014 78);
+  --color-teal-300: oklch(88.0% 0.07  50);
+  --color-teal-400: oklch(80.0% 0.13  45);
+  --color-teal-500: oklch(72.0% 0.17  38);
+  --color-teal-600: oklch(63.5% 0.20  33);
+  --color-teal-700: oklch(57.2% 0.207 31);
+  --color-teal-800: oklch(47.4% 0.175 30);
+  --color-teal-900: oklch(38.0% 0.14  28);
+  --color-teal-950: oklch(24.0% 0.025 250);
+
+  /* ============================================================
+     ORIGINAL TEAL PALETTE  ← revert by uncommenting this block
+     (and commenting out the GROQ block above)
+     ============================================================
   --color-teal-50: oklch(99.48% 0.0032 197.11);
   --color-teal-100: oklch(98.28% 0.0074 197.04);
   --color-teal-200: oklch(96.36% 0.0179 196.86);
@@ -42,15 +75,21 @@
   --color-teal-800: oklch(59.53% 0.1 194.8);
   --color-teal-900: oklch(54.08% 0.0908 194.8);
   --color-teal-950: oklch(32.68% 0.047 195.1);
+  ============================================================ */
 }
 
 @theme inline {
   --animate-scroll: scroll var(--duration, 40s) var(--direction, forwards)
     linear infinite;
 
-  /* https://tailwindcss.com/docs/font-family#customizing-your-theme */
-  --font-dm-sans: 'DM Sans', sans-serif;
-  --font-work-sans: 'Work Sans', sans-serif;
+  /* ============================================================
+     GROQ FONTS: Space Grotesk (headings+body) + IBM Plex Mono
+     ORIGINAL fonts kept as comments below for easy revert
+     ============================================================ */
+  --font-dm-sans: 'Space Grotesk', system-ui, sans-serif;
+  --font-work-sans: 'Space Grotesk', system-ui, sans-serif;
+  /* --font-dm-sans: 'DM Sans', sans-serif; */
+  /* --font-work-sans: 'Work Sans', sans-serif; */
 
   @keyframes scroll {
     to {
@@ -59,14 +98,6 @@
   }
 }
 
-/*
-  The default border color has changed to `currentColor` in Tailwind CSS v4,
-  so we've added these compatibility styles to make sure everything still
-  looks the same as it did with Tailwind CSS v3.
-
-  If we ever want to remove these styles, we need to add an explicit border
-  color utility to any element that depends on these defaults.
-*/
 @layer base {
   *,
   ::after,
@@ -78,6 +109,7 @@
 
   body {
     @apply font-work-sans;
+    letter-spacing: -0.01em;
   }
 
   h1,
@@ -86,7 +118,11 @@
   h4,
   .dm-sans {
     @apply font-dm-sans;
+    letter-spacing: -0.02em;
+    font-weight: 300;
   }
+
+  h1 { font-weight: 300; }
 
   button:not(:disabled),
   [role='button']:not(:disabled) {
