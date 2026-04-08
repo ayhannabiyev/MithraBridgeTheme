@@ -2,6 +2,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&display=swap');
 @import 'tailwindcss';
 
+/* ============================================================
+   GROQ THEME TOGGLE
+   Comment this line out to revert to the original teal theme:
+   ============================================================ */
+@import './groq-theme.css';
+
 /* Preline UI */
 @source '../../../node_modules/preline/dist/*.js';
 @import '../../../node_modules/preline/variants.css';

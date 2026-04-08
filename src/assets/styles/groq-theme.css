@@ -1,0 +1,96 @@
+/* ============================================================
+   GROQ BRAND THEME
+   ============================================================
+   To DISABLE this theme: comment out the import in global.css:
+     /* @import './groq-theme.css'; * /
+   To RE-ENABLE: uncomment the line above.
+   ============================================================ */
+
+/* --- Groq Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+/* ============================================================
+   COLOR PALETTE OVERRIDE
+   Groq Brand Colors replace the teal palette:
+   - Primary accent: #F43E01 (Groq Orange)
+   - Dark hover:     #C23101
+   - Backgrounds:    #FAFAF8 / #F3F3EE / #E8E8DE
+   - Dark UI:        #2D2F33
+   ============================================================ */
+
+@theme {
+  /* Teal → Groq Orange remapping */
+  --color-teal-50:  oklch(98.4% 0.005 45);     /* #FAFAF8 - Groq bg light */
+  --color-teal-100: oklch(96.2% 0.012 70);     /* #F3F3EE - Groq utility-95 */
+  --color-teal-200: oklch(92.0% 0.05  60);     /* #FFD1A3 - Groq orange light */
+  --color-teal-300: oklch(84.0% 0.1   55);     /* #FFC07A - medium orange */
+  --color-teal-400: oklch(77.0% 0.14  55);     /* #FE9E20 - Groq orange middle */
+  --color-teal-500: oklch(68.0% 0.18  43);     /* #FF6A2A - mid orange */
+  --color-teal-600: oklch(59.0% 0.21  35);     /* #E8400A - dark orange */
+  --color-teal-700: oklch(52.4% 0.209 31.5);   /* #F43E01 - Groq orange base */
+  --color-teal-800: oklch(44.0% 0.19  30);     /* #C23101 - Groq orange dark */
+  --color-teal-900: oklch(35.0% 0.15  30);     /* #8B2200 - deeper orange */
+  --color-teal-950: oklch(24.0% 0.044 260);    /* #2D2F33 - Groq utility-20-blue */
+
+  /* Groq Fonts */
+  --font-dm-sans: 'Space Grotesk', system-ui, sans-serif;
+  --font-work-sans: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+/* ============================================================
+   TYPOGRAPHY OVERRIDES
+   Space Grotesk for body + headings (Groq's typeface)
+   IBM Plex Mono for code / labels
+   ============================================================ */
+
+@layer base {
+  body {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6, .dm-sans {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-weight: 300;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    font-weight: 300;
+  }
+
+  h2 {
+    font-weight: 300;
+  }
+
+  /* Groq-style pill buttons (fully rounded) */
+  .btn-groq {
+    border-radius: 1000px;
+  }
+}
+
+/* ============================================================
+   COMPONENT-LEVEL OVERRIDES
+   Fine-tune specific UI elements to match Groq aesthetics
+   ============================================================ */
+
+@layer base {
+  /* Header: slightly opaque cream background like Groq's nav */
+  header {
+    background: color-mix(in oklch, #FAFAF8 92%, transparent) !important;
+    backdrop-filter: blur(12px);
+    border-color: color-mix(in oklch, #2D2F33 15%, transparent);
+  }
+
+  /* Pill-style buttons — Groq uses fully rounded CTAs */
+  a[class*="rounded-lg"],
+  button[class*="rounded-lg"] {
+    border-radius: 1000px;
+  }
+
+  /* Code / mono label style (Groq uses IBM Plex Mono for eyebrows) */
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+}
