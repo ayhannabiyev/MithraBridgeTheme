@@ -5,15 +5,15 @@ import Icon from '@ui/icons/Icon.astro';
 import ContactForm from '@ui/forms/ContactForm.astro';
 import type { WithContext, Thing } from 'schema-dts';
 
-const addressHeading = 'Our address:';
+const addressHeading = 'Location:';
 const emailHeading = 'Contact us by email:';
-const knowledgeBaseHeading = 'Knowledge base';
+const knowledgeBaseHeading = 'Resources';
 
 const contactDetails = {
-  addressLine1: '1234 1st Ave Ste 300',
-  addressLine2: 'Seattle, WA 98104, USA',
+  addressLine1: 'Istanbul',
+  addressLine2: 'Turkey',
   phone: '1 (833) 328-2669',
-  email: 'info@datanova.com',
+  email: 'mithrasbridge@gmail.com',
 };
 
 const knowledgeBaseDetails = {
@@ -28,9 +28,9 @@ const subTitle = 'Questions, Comments or Feedback.';
 
 // SEO metadata for the page
 const seo = {
-  title: 'Contact DataNova',
+  title: 'Contact MithraBridge',
   description:
-    'Get in touch with DataNova for inquiries, support, and feedback. Reach out via email, phone, or visit our office.',
+    'Get in touch with MithraBridge for inquiries, support, and feedback. Reach out via email or phone.',
 };
 
 // Schema.org metadata for SEO
@@ -40,15 +40,15 @@ const schema: WithContext<Thing> = {
   inLanguage: 'en-US',
   '@id': Astro.url.href,
   url: Astro.url.href,
-  name: 'Contact DataNova',
+  name: 'Contact MithraBridge',
   description:
-    'Reach out to DataNova for any questions, support, or business inquiries. Our team is ready to assist you.',
+    'Reach out to MithraBridge for any questions, support, or business inquiries. Our team is ready to assist you.',
   isPartOf: {
     '@type': 'WebSite',
     url: `${Astro.site}`,
-    name: 'DataNova',
+    name: 'MithraBridge',
     description:
-      'DataNova Analytics Inc. provides advanced analytics for Excel to help businesses unlock actionable insights quickly with no coding required.',
+      'MithraBridge Inc. is a leading SaaS platform providing intelligent solutions for modern businesses.',
   },
 };
 ---

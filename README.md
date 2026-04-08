@@ -1,17 +1,17 @@
-# Versatile Astro Template for Multi-Page Websites
+# MithraBridge - Modern SaaS Platform Template
 
-![DataNova](https://github.com/user-attachments/assets/b2ca99ee-8161-4755-9b66-205993ef2910)
+![MithraBridge](https://github.com/user-attachments/assets/b2ca99ee-8161-4755-9b66-205993ef2910)
 
-DataNova is an open-source, multi-page website template designed for flexibility — perfect for marketing sites, documentation hubs, and dynamic applications. Built with [Astro](https://astro.build/), [Tailwind CSS](https://tailwindcss.com/), and [Preline UI](https://preline.co/), it seamlessly integrates with [Keystatic CMS](https://keystatic.com/) and [Astro DB](https://docs.astro.build/en/guides/astro-db/) for effortless content management and data handling.
+MithraBridge is a modern, feature-rich SaaS platform template built with [Astro](https://astro.build/), [Tailwind CSS](https://tailwindcss.com/), and [Preline UI](https://preline.co/). It seamlessly integrates with [Keystatic CMS](https://keystatic.com/) and [Astro DB](https://docs.astro.build/en/guides/astro-db/) for effortless content management and data handling.
 
 <p align="left">
-    <a href="https://data-nova.vercel.app/" target="_blank">
-      <img src="https://vyclk3sx0z.ufs.sh/f/hv6ttNERWpXuqUIngOw7LPxRH0YaWDig162pXztwTZovEuJN" alt="DataNova Site" /></a>
+    <a href="https://mithrasbridge.com/" target="_blank">
+      <img src="https://vyclk3sx0z.ufs.sh/f/hv6ttNERWpXuqUIngOw7LPxRH0YaWDig162pXztwTZovEuJN" alt="MithraBridge Site" /></a>
 </p>
 
 ## Table of Contents
 
-- [Why Choose DataNova?](#why-choose-datanova)
+- [Why Choose MithraBridge?](#why-choose-mithrasbridge)
   - [Features](#features)
 - [What's New](#whats-new)
 - [Getting Started](#getting-started)
@@ -47,11 +47,11 @@ DataNova is an open-source, multi-page website template designed for flexibility
 - [Contributing](#contributing)
 - [License](#license)
 
-## Why Choose DataNova?
+## Why Choose MithraBridge?
 
-- **Versatile:** Build a variety of websites, from blogs and landing pages to complex applications.
+- **Modern SaaS Foundation:** Pre-built with SaaS-specific features and best practices.
 - **Easy content management:** Keystatic CMS makes it simple to manage and update your content.
-- **Modern technology:** Built with Astro for fast, lightweight, and SEO-friendly websites.
+- **Performance-first:** Built with Astro for fast, lightweight, and SEO-friendly websites.
 - **Developer-friendly:** Modular, customizable, and extendable architecture.
 
 ### Features
