@@ -4,8 +4,8 @@ export const downloadsMenu = [
     items: [
       {
         icon: 'download',
-        title: 'MithraBridge',
-        description: 'Download the free trial version of MithraBridge.',
+        title: 'MithrasBridge',
+        description: 'Download the free trial version of MithrasBridge.',
         href: '/downloads/datanova-core',
       },
     ],
@@ -31,7 +31,7 @@ export const downloadsMenu = [
         icon: 'arrowPath',
         title: 'Subscription Licensing',
         description:
-          'Register MithraBridge with a subscription license for seamless updates.',
+          'Register MithrasBridge with a subscription license for seamless updates.',
         href: '/downloads/subscription-licensing',
       },
     ],

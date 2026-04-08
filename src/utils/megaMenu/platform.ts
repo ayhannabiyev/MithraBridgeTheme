@@ -1,7 +1,7 @@
 export const platformMenu = [
   {
     href: '/platform',
-    title: 'MithraBridge Core',
+    title: 'MithrasBridge Core',
     description: 'AI-powered analytics and data modeling engine.',
     image: 'datanova',
   },
